@@ -1,4 +1,4 @@
-# Hoiii, I'm Srishti! 🦋
+# Hello, I'm Srishti! 🦋
 I’m a Hybrid Reliability Architect and an Engineer at Heart who believes that code 
 should be as resilient as it is beautiful. While I spend my days orchestrating enterprise 
 systems and leading automation at scale, my heart lives at the intersection of logic, aesthetics, and storytelling. 🎀💻
